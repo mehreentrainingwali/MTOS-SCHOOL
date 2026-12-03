@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+    <defs>
+      <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0a1638"/>
+        <stop offset="100%" stop-color="#040817"/>
+      </linearGradient>
+      <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ef6f96"/>
+        <stop offset="100%" stop-color="#f8c6d5"/>
+      </linearGradient>
+      <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="12" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+    </defs>
+    <rect width="640" height="400" fill="url(#bg)"/>
+    
+    <!-- Subtle Grid -->
+    <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+      <line x1="0" y1="100" x2="640" y2="100"/>
+      <line x1="0" y1="200" x2="640" y2="200"/>
+      <line x1="0" y1="300" x2="640" y2="300"/>
+      <line x1="160" y1="0" x2="160" y2="400"/>
+      <line x1="320" y1="0" x2="320" y2="400"/>
+      <line x1="480" y1="0" x2="480" y2="400"/>
+    </g>
+
+    <!-- Glowing Aura -->
+    <circle cx="320" cy="180" r="130" fill="#ef6f96" opacity="0.12" filter="url(#glow)"/>
+
+    <!-- Outer Frame -->
+    <rect x="24" y="24" width="592" height="352" rx="16" fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-opacity="0.4"/>
+    
+    <!-- Center Card Mockup -->
+    <g transform="translate(320, 175)">
+      <rect x="-120" y="-60" width="240" height="120" rx="14" fill="#0c1a42" stroke="url(#accent)" stroke-width="2" filter="url(#glow)"/>
+      <circle cx="0" cy="-8" r="28" fill="#071333" stroke="url(#accent)" stroke-width="1.5"/>
+      <rect x="-14" y="-12" width="28" height="20" rx="3" fill="none" stroke="#ef6f96" stroke-width="2"/><line x1="-14" y1="-6" x2="14" y2="-6" stroke="#ef6f96" stroke-width="2"/>
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="320" y="275" font-family="'Cinzel', 'Playfair Display', serif" font-size="20" font-weight="700" letter-spacing="1.5" fill="#ffffff" text-anchor="middle">AI-Assisted Web Studio</text>
+    <text x="320" y="302" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#ef6f96" text-anchor="middle">STUDENT PORTFOLIO & WEB BUILDING</text>
+    <text x="320" y="345" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="500" letter-spacing="1" fill="#9eaccc" opacity="0.8" text-anchor="middle">MTOS • MEHREEN TRAININGWALI ONLINE SCHOOL</text>
+  </svg>
